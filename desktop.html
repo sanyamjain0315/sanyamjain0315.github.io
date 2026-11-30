@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Sanyam Jain · Desktop</title>
+        <link rel="stylesheet" href="desktop.css" />
+        <script defer src="profile.js"></script>
+        <script defer src="desktop.js"></script>
+    </head>
+    <body>
+        <svg
+            class="definitions"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+        >
+            <defs>
+                <linearGradient id="screen" x2="1" y2="1">
+                    <stop stop-color="#c1f7ff" />
+                    <stop offset=".45" stop-color="#58bfe9" />
+                    <stop offset=".46" stop-color="#268ac6" />
+                    <stop offset="1" stop-color="#145492" />
+                </linearGradient>
+                <linearGradient id="metal" x2="0" y2="1">
+                    <stop stop-color="#f5fafc" />
+                    <stop offset="1" stop-color="#879dac" />
+                </linearGradient>
+                <linearGradient id="paper" x2=".2" y2="1">
+                    <stop stop-color="#fff09f" />
+                    <stop offset="1" stop-color="#ecac39" />
+                </linearGradient>
+                <symbol id="pc" viewBox="0 0 48 48">
+                    <path
+                        d="M19 33h10v6l6 2v2H13v-2l6-2z"
+                        fill="url(#metal)"
+                        stroke="#596c7b"
+                    />
+                    <rect
+                        x="3"
+                        y="6"
+                        width="42"
+                        height="30"
+                        rx="3"
+                        fill="url(#metal)"
+                        stroke="#526676"
+                    />
+                    <path
+                        d="M6 9h36v23H6z"
+                        fill="url(#screen)"
+                        stroke="#485966"
+                    />
+                </symbol>
+                <symbol id="folder" viewBox="0 0 48 48">
+                    <path
+                        d="M3 12q0-4 4-4h12l5 5h17v25H3z"
+                        fill="#e3a32b"
+                        stroke="#946720"
+                    />
+                    <path d="m8 16 30-3 2 21-32 4z" fill="#fff9d6" />
+                    <path
+                        d="M3 19h42l-4 21H5z"
+                        fill="url(#paper)"
+                        stroke="#ae802c"
+                    />
+                    <path d="M6 21h36" stroke="#fff5bf" />
+                </symbol>
+                <symbol id="books" viewBox="0 0 48 48">
+                    <path d="m4 31 25-9 15 7v7l-25 9-15-8z" fill="#215f89" />
+                    <path d="m6 32 13 6 24-8v4l-24 8-13-6z" fill="#e4edf1" />
+                    <path d="m4 22 25-9 15 7v7l-25 9-15-8z" fill="#a0503c" />
+                    <path d="m6 23 13 6 24-8v4l-24 8-13-6z" fill="#fff1d0" />
+                    <path d="m5 13 25-9 14 7v7l-25 9-14-8z" fill="#398265" />
+                    <path d="m7 14 12 6 24-8v4l-24 8-12-6z" fill="#f7f2db" />
+                </symbol>
+                <symbol id="case" viewBox="0 0 48 48">
+                    <rect
+                        x="15"
+                        y="7"
+                        width="18"
+                        height="14"
+                        rx="4"
+                        fill="none"
+                        stroke="#77513b"
+                        stroke-width="4"
+                    />
+                    <rect
+                        x="3"
+                        y="14"
+                        width="42"
+                        height="27"
+                        rx="3"
+                        fill="#97633d"
+                        stroke="#613e28"
+                    />
+                    <path d="M4 16h40v11q-18 7-40 0z" fill="#c48d59" />
+                    <rect
+                        x="20"
+                        y="25"
+                        width="8"
+                        height="8"
+                        rx="1"
+                        fill="url(#paper)"
+                    />
+                </symbol>
+                <symbol id="calendar" viewBox="0 0 48 48">
+                    <rect
+                        x="5"
+                        y="9"
+                        width="38"
+                        height="33"
+                        rx="2"
+                        fill="#fffdf7"
+                        stroke="#84929b"
+                    />
+                    <path d="M5 10h38v10H5z" fill="#d86750" />
+                    <path
+                        d="M14 6v8m20-8v8"
+                        stroke="#d1e1e7"
+                        stroke-width="4"
+                    />
+                    <path
+                        d="M12 25h5m5 0h5m5 0h5m-25 7h5m5 0h5"
+                        stroke="#79909d"
+                        stroke-width="3"
+                    />
+                </symbol>
+                <symbol id="people" viewBox="0 0 48 48">
+                    <circle cx="33" cy="16" r="8" fill="#edcda0" />
+                    <path d="M22 39v-6q0-10 11-10t12 10v6z" fill="#76ab61" />
+                    <circle cx="18" cy="15" r="9" fill="#ffdcaa" />
+                    <path
+                        d="M3 42v-7q0-12 15-12t15 12v7z"
+                        fill="url(#screen)"
+                    />
+                </symbol>
+                <symbol id="chip" viewBox="0 0 48 48">
+                    <path
+                        d="M14 3v42m10-42v42M34 3v42M3 14h42M3 24h42M3 34h42"
+                        stroke="#bbcbd0"
+                        stroke-width="4"
+                    />
+                    <rect
+                        x="8"
+                        y="8"
+                        width="32"
+                        height="32"
+                        rx="3"
+                        fill="#48816b"
+                        stroke="#234b45"
+                    />
+                    <rect
+                        x="13"
+                        y="13"
+                        width="22"
+                        height="22"
+                        rx="2"
+                        fill="#28504b"
+                    />
+                    <path
+                        d="M17 18h14m-14 5h9"
+                        stroke="#a4c7ae"
+                        stroke-width="2"
+                    />
+                </symbol>
+                <symbol id="doc" viewBox="0 0 48 48">
+                    <path
+                        d="M9 3h21l9 10v31H9z"
+                        fill="#fafcff"
+                        stroke="#7b94a3"
+                        stroke-width="2"
+                    />
+                    <path d="M29 4v10h9" fill="#b9d8eb" />
+                    <circle cx="19" cy="17" r="4" fill="#65a4ce" />
+                    <path d="M13 27q0-10 6-10t6 10z" fill="#65a4ce" />
+                    <path
+                        d="M14 32h20m-20 5h16"
+                        stroke="#85a4b7"
+                        stroke-width="2"
+                    />
+                </symbol>
+                <symbol id="flag" viewBox="0 0 32 32">
+                    <g transform="translate(5 5) skewX(-10)">
+                        <path d="M0 2q6-3 11 0v10q-6-3-11 0z" fill="#ff9953" />
+                        <path d="M13 3q6 3 11 0v10q-6 3-11 0z" fill="#a9dd4f" />
+                        <path d="M0 14q6-3 11 0v9q-6-3-11 0z" fill="#6dd0ff" />
+                        <path d="M13 15q6 3 11 0v9q-6 3-11 0z" fill="#ffdb52" />
+                    </g>
+                </symbol>
+            </defs>
+        </svg>
+        <main class="desktop" aria-label="Portfolio desktop">
+            <nav id="shortcuts" aria-label="Desktop shortcuts"></nav>
+            <a class="simple" href="recruiter.html" target="_top"
+                ><svg aria-hidden="true"><use href="#doc" /></svg>Simple profile
+                <span aria-hidden="true">↗</span></a
+            >
+            <section
+                id="explorer"
+                class="glass"
+                aria-labelledby="window-title"
+                hidden
+            >
+                <header class="titlebar">
+                    <svg class="small-icon" aria-hidden="true">
+                        <use href="#folder" />
+                    </svg>
+                    <h1 id="window-title">Portfolio Explorer</h1>
+                    <div class="caption-buttons">
+                        <button
+                            type="button"
+                            id="minimize"
+                            aria-label="Minimize"
+                        >
+                            −</button
+                        ><button
+                            type="button"
+                            id="maximize"
+                            aria-label="Maximize"
+                        >
+                            □</button
+                        ><button type="button" id="close" aria-label="Close">
+                            ×
+                        </button>
+                    </div>
+                </header>
+                <div class="address">
+                    <svg class="small-icon" aria-hidden="true">
+                        <use href="#pc" /></svg
+                    >Desktop <span>›</span> Portfolio <span>›</span>
+                    <strong id="crumb"></strong>
+                </div>
+                <div class="explorer-body">
+                    <nav id="library" aria-label="Portfolio sections"></nav>
+                    <article
+                        id="content"
+                        tabindex="0"
+                        aria-labelledby="section-title"
+                    ></article>
+                </div>
+                <footer class="statusline" id="statusline"></footer>
+            </section>
+            <aside id="tour" class="glass" aria-labelledby="tour-title" hidden>
+                <header class="titlebar">
+                    <span class="guide-light" aria-hidden="true"></span>
+                    <h2>Desktop Guide</h2>
+                    <button type="button" id="dismiss" aria-label="Close tour">
+                        ×
+                    </button>
+                </header>
+                <div class="tour-paper">
+                    <div class="tour-main">
+                        <div class="portrait" aria-hidden="true">
+                            <svg
+                                id="sprite"
+                                viewBox="0 0 20 24"
+                                shape-rendering="crispEdges"
+                            ></svg>
+                        </div>
+                        <div>
+                            <small id="tour-step"></small>
+                            <h3 id="tour-title"></h3>
+                            <p id="speech"></p>
+                        </div>
+                    </div>
+                    <div class="tour-nav">
+                        <span id="dots" aria-hidden="true"></span
+                        ><button type="button" id="pause">Pause</button
+                        ><button type="button" id="next">Next ›</button>
+                    </div>
+                </div>
+            </aside>
+            <noscript
+                ><p>
+                    JavaScript is off.
+                    <a href="recruiter.html" target="_top"
+                        >Open the simple profile</a
+                    >
+                    instead.
+                </p></noscript
+            >
+        </main>
+        <nav id="start-panel" class="glass" aria-label="Start panel" hidden>
+            <h2>Sanyam Jain</h2>
+            <p>Personal desktop</p>
+            <div class="start-list">
+                <button id="browse" type="button">Portfolio Explorer</button
+                ><button id="replay" type="button">Replay desktop tour</button
+                ><a href="recruiter.html" target="_top">Simple profile ↗</a>
+            </div>
+            <h3>Résumés</h3>
+            <div class="resume-list">
+                <a
+                    href="Sanyam_Jain_Resume_AI_Engineer.pdf"
+                    target="_blank"
+                    rel="noopener"
+                    >AI Engineer (PDF) ↗</a
+                ><a
+                    href="Sanyam_Jain_Resume_SWE_Backend.pdf"
+                    target="_blank"
+                    rel="noopener"
+                    >Backend Engineer (PDF) ↗</a
+                >
+            </div>
+        </nav>
+        <footer class="taskbar">
+            <button
+                id="start"
+                type="button"
+                aria-label="Start — replay welcome tour"
+                title="Start — replay welcome tour"
+                aria-controls="tour"
+            >
+                <svg aria-hidden="true"><use href="#flag" /></svg></button
+            ><button
+                id="menu-toggle"
+                type="button"
+                aria-controls="start-panel"
+                aria-expanded="false"
+                aria-label="Portfolio menu"
+                title="Portfolio menu"
+            >
+                Menu ▴</button
+            ><button
+                id="task"
+                type="button"
+                aria-controls="explorer"
+                aria-expanded="false"
+                aria-label="Open Portfolio Explorer"
+                title="Portfolio Explorer"
+            >
+                <svg aria-hidden="true"><use href="#folder" /></svg
+                ><span>Portfolio Explorer</span>
+            </button>
+            <div class="tray">
+                <time id="clock"></time
+                ><button
+                    type="button"
+                    id="show-desktop"
+                    title="Show desktop"
+                    aria-label="Show desktop"
+                ></button>
+            </div>
+        </footer>
+    </body>
+</html>
