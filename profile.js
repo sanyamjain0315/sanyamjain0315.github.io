@@ -34,7 +34,7 @@ window.portfolioProfile = {
   welcome: [
     {
       title: "Welcome home",
-      body: "Hi, I am Sanyam Jain. I hope you like this windows 7 aesthetic because this is my favorite",
+      body: "Hi, I am Sanyam Jain. I hope you like this windows 7 aesthetic!",
     },
     {
       title: "I’m into backend and systems engineering",
