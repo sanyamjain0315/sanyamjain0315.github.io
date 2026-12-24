@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#184f85">
+  <meta name="description" content="Explore engineering work, projects and résumés in a Windows 7-style portfolio desktop.">
+  <title>Portfolio Desktop</title>
+  <link rel="stylesheet" href="assets/css/desktop.css">
+  <script defer src="profile.js"></script>
+  <script defer src="assets/js/desktop.js"></script>
+  <script defer src="assets/js/audio.js"></script>
+</head>
+<body>
+  <main id="desktop" aria-label="Portfolio desktop">
+    <nav id="shortcuts" aria-label="Desktop shortcuts"></nav>
+    <a class="shortcut recruiter" href="recruiter/">
+      <svg aria-hidden="true"><use href="assets/images/shell.svg#profile-sheet"/></svg>
+      <span>Recruiter view</span>
+    </a>
+    <section id="explorer" class="window" role="dialog" aria-labelledby="window-title" hidden>
+      <header class="caption" id="drag-handle">
+        <svg aria-hidden="true"><use href="assets/images/shell.svg#explorer"/></svg>
+        <h1 id="window-title">Portfolio Explorer</h1>
+        <div class="caption-buttons">
+          <button id="minimize" title="Minimize" aria-label="Minimize">−</button>
+          <button id="maximize" title="Maximize" aria-label="Maximize">□</button>
+          <button id="close" class="close" title="Close Explorer" aria-label="Close Explorer">×</button>
+        </div>
+      </header>
+      <div class="location">
+        <button id="back" aria-label="Back" title="Back">←</button>
+        <button id="forward" aria-label="Forward" title="Forward">→</button>
+        <nav class="address" aria-label="Folder path">
+          <svg aria-hidden="true"><use href="assets/images/shell.svg#folder"/></svg>
+          <button id="root-crumb">Portfolio</button><span id="crumb"></span>
+        </nav>
+        <input id="search" type="search" aria-label="Search current folder">
+      </div>
+      <div class="commands" role="group" aria-label="Folder commands">
+        <button id="sort" aria-pressed="false">Sort A–Z</button>
+        <button id="details" aria-pressed="true">Show details</button>
+      </div>
+      <div class="panes">
+        <nav id="library" aria-label="Explorer folders"></nav>
+        <article id="results" tabindex="0" aria-labelledby="folder-title">
+          <h2 id="folder-title"></h2>
+          <div id="items"></div>
+        </article>
+      </div>
+      <footer id="status" role="status"></footer>
+    </section>
+    <section id="tour" class="window" role="dialog" aria-labelledby="tour-caption" hidden>
+      <header class="caption">
+        <svg aria-hidden="true"><use href="assets/images/shell.svg#pc"/></svg>
+        <h2 id="tour-caption">Welcome to the desktop</h2>
+        <div class="caption-buttons"><button id="dismiss" class="close" title="Close welcome" aria-label="Close welcome">×</button></div>
+      </header>
+      <div class="dialog-paper">
+        <div class="message">
+          <svg class="guide" viewBox="0 0 18 24" shape-rendering="crispEdges" aria-hidden="true">
+            <path fill="#45332c" d="M5 2h8v2h2v6H3V4h2z"/><path fill="#f0bc91" d="M5 6h8v6h-2v2H7v-2H5zM2 15h3v4H2zm12 0h2v4h-2z"/><path fill="#38291f" d="M6 7h1v2H6zm5 0h1v2h-1z"/><path fill="#2985ad" d="M4 12h3l2 2 2-2h3v2h2v2h-3v3H5v-3H2v-2h2z"/><path fill="#354965" d="M5 18h8v4h-3v-2H8v2H5z"/><path fill="#443c38" d="M4 22h4v1H4zm6 0h4v1h-4z"/>
+            <g class="tour-prop server"><path fill="#273e4b" d="M1 13h16v7H1z"/><path fill="#7298ad" d="M2 14h14v2H2zm0 3h14v2H2z"/><path fill="#a7f071" d="M13 14h2v1h-2zm0 3h2v1h-2z"/></g>
+            <g class="tour-prop phone"><path fill="#273e4b" d="M12 12h5v9h-5z"/><path fill="#74dcff" d="M13 13h3v5h-3z"/><path fill="#b4c8d4" d="M14 19h1v1h-1z"/></g>
+            <g class="tour-prop vision"><path fill="#2b4053" d="M3 6h12v4H3z"/><path fill="#74dcff" d="M4 7h3v2H4zm6 0h3v2h-3z"/></g>
+          </svg>
+          <div aria-live="polite"><h3 id="tour-title"></h3><p id="speech"></p></div>
+        </div>
+        <div class="dialog-actions">
+          <button type="button" id="startup-sound">Play startup sound</button>
+          <button id="pause">Pause</button><button id="next">Next ›</button>
+        </div>
+      </div>
+    </section>
+    <noscript><p>JavaScript is off. <a href="recruiter/">Read the recruiter profile instead.</a></p></noscript>
+  </main>
+  <footer class="taskbar" aria-label="Taskbar">
+    <button id="start" aria-label="Start — replay welcome" title="Start — replay welcome" aria-controls="tour"><img src="assets/images/start-orb.png" draggable="false" width="36" height="36" alt=""></button>
+    <nav class="pins" aria-label="Pinned applications">
+      <button id="task" aria-label="Open Portfolio Explorer" title="Portfolio Explorer" aria-controls="explorer" aria-expanded="false"><svg aria-hidden="true"><use href="assets/images/shell.svg#explorer"/></svg></button>
+      <button id="resumes-pin" aria-label="Open résumés" title="Résumés"><svg aria-hidden="true"><use href="assets/images/shell.svg#doc"/></svg></button>
+      <button id="contact-pin" aria-label="Open contact links" title="Contact"><svg aria-hidden="true"><use href="assets/images/shell.svg#mail"/></svg></button>
+      <a href="recruiter/" aria-label="Recruiter view" title="Recruiter view"><svg aria-hidden="true"><use href="assets/images/shell.svg#case"/></svg></a>
+    </nav>
+    <div class="tray">
+      <svg aria-hidden="true"><use href="assets/images/shell.svg#network"/></svg>
+      <svg aria-hidden="true"><use href="assets/images/shell.svg#volume"/></svg>
+      <time id="clock"></time>
+      <button id="show-desktop" aria-label="Show desktop" title="Show desktop" aria-pressed="false"></button>
+    </div>
+  </footer>
+</body>
+</html>

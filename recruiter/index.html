@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Engineering portfolio: experience, selected work and résumés.">
+  <title>Engineering portfolio</title>
+  <link rel="stylesheet" href="../assets/css/recruiter.css">
+  <script src="../profile.js" defer></script>
+  <script src="../assets/js/recruiter.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to profile</a>
+  <header class="wrap mast">
+    <span class="monogram" id="monogram"></span>
+    <a class="mail" id="header-email" aria-label="Email">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="1.5"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>
+    </a>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="headline">
+      <p class="greeting" id="greeting"></p>
+      <h1 id="headline">Engineering portfolio</h1>
+      <p class="summary" id="summary"></p>
+      <nav class="links resumes" id="resumes" aria-label="Résumés"></nav>
+      <noscript><p>Enable JavaScript to view the profile and résumé links.</p></noscript>
+    </section>
+    <section class="chapter" aria-labelledby="capabilities">
+      <h2 id="capabilities">Capabilities</h2>
+      <div class="capabilities" id="capability-list"></div>
+      <template id="capability-icons">
+        <svg data-icon="laptop" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16V6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v10"/><path d="M5 16h14l3 3H2z"/></svg>
+        <svg data-icon="vision" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+        <svg data-icon="backend" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-2 16"/></svg>
+        <svg data-icon="data" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="9" width="5" height="6" rx="1"/><rect x="16" y="3" width="6" height="6" rx="1"/><rect x="16" y="15" width="6" height="6" rx="1"/><path d="M7 12h4V6h5m-5 6v6h5"/></svg>
+        <svg data-icon="gpu" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" rx="1.5"/><path d="M9 2v3.5M15 2v3.5M9 18.5V22m6-3.5V22M2 9h3.5M2 15h3.5m13-6H22m-3.5 6H22"/><rect x="9" y="9" width="6" height="6"/></svg>
+      </template>
+    </section>
+    <div id="work"></div>
+  </main>
+  <footer class="wrap chapter" id="contact">
+    <h2>Contact</h2>
+    <div>
+      <address id="contact-address"></address>
+      <div class="links" id="contact-links"></div>
+      <a class="desktop" href="../">Desktop view <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
